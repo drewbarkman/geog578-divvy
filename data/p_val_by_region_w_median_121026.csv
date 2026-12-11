@@ -1,0 +1,8 @@
+,region,ridership_by_day_close_median,ridership_by_day_far_median,ridership_by_day_pval,percent_members_close_median,percent_members_far_median,percent_members_pval,average_ride_time_min_close_median,average_ride_time_min_far_median,average_ride_time_min_pval
+0,CENTRAL,88.7213,81.3893,0.4239,58.3892,58.7922,0.7056,14.2022,14.7153,0.2507
+1,FAR SOUTH,4.4508,0.9344,0.1027,25.4144,22.8499,0.9399,16.2953,21.6273,0.2609
+2,NORTH,61.377,59.1967,0.1921,57.7896,55.7068,0.0174,13.8985,14.7824,0.1107
+3,NORTHWEST,16.2459,4.6393,0.0032,52.7646,48.0263,0.0276,17.5343,17.566,0.2214
+4,SOUTHEAST,4.1721,1.8525,0.0875,42.8997,40.0,0.9732,15.7254,18.2953,0.0079
+5,SOUTHWEST,4.6803,0.9877,0.0104,35.2134,33.4524,0.8578,12.7076,16.4231,0.0411
+6,WEST,6.1885,3.4426,0.3968,50.9554,52.6567,0.9782,15.9277,16.0216,0.9528

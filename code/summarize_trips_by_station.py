@@ -13,6 +13,7 @@ divvy_trips['ended_at'] = pd.to_datetime(divvy_trips['ended_at'], format = "mixe
 
 # filter out trips without a start/end station
 station_info_present = (~divvy_trips['start_station_name'].isna()) & (~divvy_trips['end_station_name'].isna())
+divvy_trips = divvy_trips[station_info_present]
 
 # filter out rides too short or too long
 divvy_trips['ride_length_timestamp'] = divvy_trips['ended_at'] - divvy_trips['started_at']
