@@ -1,0 +1,253 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!--Record created using version 2.2.1 of the USGS Metadata Wizard tool. (https://github.com/DOI-USGS/fort-pymdwizard)-->
+<metadata>
+  <idinfo>
+    <citation>
+      <citeinfo>
+        <origin>Andrew J. Barkman</origin>
+        <origin>Ben T. Hurwitz</origin>
+        <pubdate>20261211</pubdate>
+        <title>Divvy Stations in Chicago with Performance Statistics, Derived from Divvy Trip Data between 5/13/2022 and 9/15/2022</title>
+        <geoform>vector digital data</geoform>
+      </citeinfo>
+    </citation>
+    <descript>
+      <abstract>The dataset features bike-share stations spread across Chicago, with statistics like trip volume (ridership_by_day), member composition (percent_members), and average ride duration (average_ride_time_min). These are calculated between the time period May 13th, 2022 to Sept 15th, 2022. The stations are pulled from a combination of City of Chicago's Open Data Portal and Open Street Maps.</abstract>
+      <purpose>The dataset was made for a class project, which studied if Divvy station performance is affected by how close/far they are from an 'L' station. This dataset is accurate, but use at your own discretion.</purpose>
+    </descript>
+    <timeperd>
+      <timeinfo>
+        <rngdates>
+          <begdate>20220513</begdate>
+          <enddate>20220915</enddate>
+        </rngdates>
+      </timeinfo>
+      <current>ground condition</current>
+    </timeperd>
+    <status>
+      <progress>Complete</progress>
+      <update>None planned</update>
+    </status>
+    <spdom>
+      <bounding>
+        <westbc>-87.8329</westbc>
+        <eastbc>-87.5282</eastbc>
+        <northbc>42.0649</northbc>
+        <southbc>41.6485</southbc>
+      </bounding>
+    </spdom>
+    <keywords>
+      <theme>
+        <themekt>ISO 19115 Topic Category</themekt>
+        <themekey>transportation</themekey>
+      </theme>
+      <theme>
+        <themekt>USGS Thesaurus</themekt>
+        <themekey>transportation</themekey>
+      </theme>
+      <place>
+        <placekt>Common geographic areas</placekt>
+        <placekey>Chicago</placekey>
+      </place>
+    </keywords>
+    <accconst>No access constraints. Please see 'Distribution Information' for details.</accconst>
+    <useconst>These data are marked with a Creative Commons Zero v1.0 Universal (CC0-1.0) public domain dedication and do not have any use constraints. Users are advised to read the dataset's metadata thoroughly to understand appropriate use and data limitations.</useconst>
+    <ptcontac>
+      <cntinfo>
+        <cntperp>
+          <cntper>Andrew J. Barkman</cntper>
+        </cntperp>
+        <cntaddr>
+          <addrtype>mailing</addrtype>
+          <address>-</address>
+          <city>Madison</city>
+          <state>WI</state>
+          <postal>53703</postal>
+        </cntaddr>
+        <cntvoice>-</cntvoice>
+        <cntemail>djbarkman25@gmail.com</cntemail>
+      </cntinfo>
+    </ptcontac>
+  </idinfo>
+  <dataqual>
+    <attracc>
+      <attraccr>They are accurate, but rely on Divvy's public trip data being accurate. </attraccr>
+    </attracc>
+    <logic>All values fall in expected ranges, and there should not be any duplicate values.</logic>
+    <complete>They are accurate, but rely on Divvy's public trip data being accurate. </complete>
+    <lineage>
+      <srcinfo>
+        <srccite>
+          <citeinfo>
+            <origin>Divvy</origin>
+            <pubdate>20221001</pubdate>
+            <title>Divvy Trips in Chicago throughout 2022</title>
+            <geoform>tabular digital data</geoform>
+            <onlink>https://www.divvybikes.com/system-data</onlink>
+          </citeinfo>
+        </srccite>
+        <typesrc>Digital and/or Hardcopy</typesrc>
+        <srctime>
+          <timeinfo>
+            <rngdates>
+              <begdate>20220101</begdate>
+              <enddate>20221231</enddate>
+            </rngdates>
+          </timeinfo>
+          <srccurr>publication date</srccurr>
+        </srctime>
+        <srccitea>Divvy Trips</srccitea>
+        <srccontr>Divvy</srccontr>
+      </srcinfo>
+      <procstep>
+        <procdesc>We ran a Python script to create this data, cleaning the trip data, summarizing by station, and then joining it to geospatial data.</procdesc>
+        <procdate>20221210</procdate>
+      </procstep>
+    </lineage>
+  </dataqual>
+  <spdoinfo>
+    <direct>Vector</direct>
+    <ptvctinf>
+      <sdtsterm>
+        <sdtstype>Entity point</sdtstype>
+        <ptvctcnt>849</ptvctcnt>
+      </sdtsterm>
+    </ptvctinf>
+  </spdoinfo>
+  <spref>
+    <horizsys>
+      <geograph>
+        <latres>0.0197402962</latres>
+        <longres>0.0263762162</longres>
+        <geogunit>Decimal seconds</geogunit>
+      </geograph>
+      <geodetic>
+        <horizdn>WGS_1984</horizdn>
+        <ellips>WGS 84</ellips>
+        <semiaxis>6378137.0</semiaxis>
+        <denflat>298.257223563</denflat>
+      </geodetic>
+    </horizsys>
+  </spref>
+  <eainfo>
+    <detailed>
+      <enttyp>
+        <enttypl>divvy_with_stats_for_usgs.csv</enttypl>
+        <enttypd>Comma Separated Value (CSV) file containing data.</enttypd>
+        <enttypds>Producer Defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>id</attrlabl>
+        <attrdef>ID Column</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv>
+          <udom>Long ids</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>station_na</attrlabl>
+        <attrdef>Divvy Station name. </attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv><udom>Name of Divvy Station, often based off nearby roads</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>station_loose</attrlabl>
+        <attrdef>Loose versions of Divvy names. May be easier to join.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv><udom>Loose versions of Divvy names. </udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>ridership_by_day</attrlabl>
+        <attrdef>Number of riders per day, measured by number of rides started + number of rides ended at each station.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv><rdom>
+            <rdommin>0.0081967213114754</rdommin>
+            <rdommax>716.590163934426</rdommax>
+            <attrunit>Trips per Day</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>percent_members</attrlabl>
+        <attrdef>Percent of rides with a membership, measured by number of rides started + number of rides ended at each station.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv><rdom>
+            <rdommin>0.0</rdommin>
+            <rdommax>94.67</rdommax>
+            <attrunit>Percent</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>average_ride_time_min</attrlabl>
+        <attrdef>Average ride duration in minutes, measured by number of rides started + number of rides ended at each station.</attrdef>
+        <attrdefs>Producer Defined</attrdefs>
+        <attrdomv><rdom>
+            <rdommin>3.08333333333333</rdommin>
+            <rdommax>40.2501633833333</rdommax>
+            <attrunit>Minutes</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+    </detailed>
+  </eainfo>
+  <distinfo>
+    <distrib>
+      <cntinfo>
+        <cntperp>
+          <cntper>Andrew J. Barkman</cntper>
+        </cntperp>
+        <cntaddr>
+          <addrtype>mailing address</addrtype>
+          <address>-</address>
+          <city>Madison</city>
+          <state>WI</state>
+          <postal>53703</postal>
+        </cntaddr>
+        <cntvoice>-</cntvoice>
+        <cntemail>djbarkman25@gmail.com</cntemail>
+      </cntinfo>
+    </distrib>
+    <distliab>Unless otherwise stated, all data, metadata and related materials are considered to satisfy the quality standards relative to the purpose for which the data were collected. Although these data and associated metadata have been reviewed for accuracy and completeness and approved for release by the U.S. Geological Survey (USGS), no warranty expressed or implied is made regarding the display or utility of the data for other purposes, nor on all computer systems, nor shall the act of distribution constitute any such warranty.</distliab>
+    <stdorder>
+      <digform>
+        <digtinfo>
+          <formname>Digital Data</formname>
+        </digtinfo>
+        <digtopt>
+          <onlinopt>
+            <computer>
+              <networka>
+                <networkr>https://github.com/drewbarkman/geog578-divvy</networkr>
+              </networka>
+            </computer>
+          </onlinopt>
+        </digtopt>
+      </digform>
+      <fees>None</fees>
+    </stdorder>
+  </distinfo>
+  <metainfo>
+    <metd>20261210</metd>
+    <metc>
+      <cntinfo>
+        <cntperp>
+          <cntper>Andrew J. Barkman</cntper>
+        </cntperp>
+        <cntaddr>
+          <addrtype>mailing</addrtype>
+          <address>-</address>
+          <city>Madison</city>
+          <state>WI</state>
+          <postal>53703</postal>
+        </cntaddr>
+        <cntvoice>-</cntvoice>
+        <cntemail>djbarkman25@gmail.com</cntemail>
+      </cntinfo>
+    </metc>
+    <metstdn>FGDC Content Standard for Digital Geospatial Metadata</metstdn>
+    <metstdv>FGDC-STD-001-1998</metstdv>
+  </metainfo>
+</metadata>
